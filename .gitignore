@@ -1,0 +1,21 @@
+# Generated Acuity/Vivante outputs
+models/**/wksp/
+models/**/inf/
+models/**/*.json
+models/**/*.data
+models/**/*.quantize
+models/**/entropy.txt
+results/
+
+# Large source models and calibration data should use Git LFS or artifact storage.
+models/**/*.h5
+models/**/*.onnx
+models/**/*.tflite
+models/**/*.pt
+models/**/*.pb
+
+# Local configuration
+.env
+.idea/
+.vscode/
+
